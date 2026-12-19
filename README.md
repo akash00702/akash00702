@@ -1,27 +1,34 @@
 <p align="center">
-  <img src="./banner.svg" alt="Akash | Front-end and full-stack development" width="900">
+  <img src="./banner.svg" alt="Akash — front-end and full-stack development" width="960">
 </p>
 
-# Hi, I’m Akash
+<p align="center">
+  <a href="#featured-projects"><strong>Featured projects</strong></a> ·
+  <a href="#tech-stack"><strong>Tech stack</strong></a> ·
+  <a href="https://github.com/akash00702/Portfolio_V_2.O"><strong>Portfolio source</strong></a>
+</p>
 
-I’m a Computer Science and Engineering student focused on front-end and full-stack development. I’m learning to build interfaces that are easy to use and to connect them to APIs and databases.
+## About me
 
-**Working with:** HTML, CSS, JavaScript, Python, and SQL  
-**Currently practicing:** Node.js, Express, and MongoDB
+I’m Akash, a Computer Science and Engineering student focused on front-end and full-stack development. I’m practicing how to turn a browser interface into a complete feature with an API and a database behind it.
 
-## Web projects
+**Open to front-end and full-stack internships.**
 
-| Project | What to explore |
-| --- | --- |
-| [Portfolio website](https://github.com/akash00702/Portfolio_V_2.O) | Source for a personal portfolio built with HTML, CSS, and JavaScript. |
-| [Candy Crush mini-game](https://github.com/akash00702/candy-crash) | A browser match-three game with timed and endless modes. |
+## Featured projects
 
-## Other Projects
+### [Route Log Lens](https://github.com/akash00702/route-log-lens) · JavaScript
+A browser tool that turns local API logs into a ranked list of slow and failing routes. Open the included sample to see the results without uploading any data.
 
-| Project | What it does |
-| --- | --- |
-| [Route Log Lens](https://github.com/akash00702/route-log-lens) | Ranks slow or failing API routes from local request logs. Open the sample in your browser. |
-| [Dependency Wave Planner](https://github.com/akash00702/dependency-wave-planner) | Plans parallel tasks, flags dependency cycles, and estimates project duration. |
-| [CSV Quality Audit](https://github.com/akash00702/csv-quality-audit) | Checks CSV files for missing values, duplicates, and malformed rows. |
+### [Candy Crush Mini-game](https://github.com/akash00702/candy-crash) · JavaScript
+A match-three browser game with timed and endless modes, a scoreboard, and a timer.
 
-I’m interested in front-end and full-stack internship opportunities.
+### [Dependency Wave Planner](https://github.com/akash00702/dependency-wave-planner) · Node.js
+A CLI that groups tasks by dependency, detects cycles, and estimates how long a project can take with parallel work.
+
+**More projects:** [Portfolio website source](https://github.com/akash00702/Portfolio_V_2.O) · [CSV Quality Audit](https://github.com/akash00702/csv-quality-audit)
+
+## Tech stack
+
+- **Front end:** HTML, CSS, JavaScript
+- **Programming and data:** Python, SQL
+- **Currently practicing:** Node.js, Express, MongoDB
