@@ -3,35 +3,41 @@
 </p>
 
 <p align="center">
-  <a href="#featured-projects"><strong>Featured projects</strong></a> ·
+  <a href="#featured-work"><strong>Featured work</strong></a> ·
   <a href="#tech-stack"><strong>Tech stack</strong></a> ·
   <a href="https://github.com/akash00702/Portfolio_V_2.O"><strong>Portfolio source</strong></a>
 </p>
 
 ## About me
 
-I’m Akash, a Computer Science and Engineering student focused on front-end and full-stack development. I’m practicing how to turn a browser interface into a complete feature with an API and a database behind it.
+I’m Akash, a Computer Science and Engineering student focused on front-end and full-stack development. I’m practicing the full path from a browser UI to an API and database, with an emphasis on making projects easy to run and understand.
 
 **Open to front-end and full-stack internships.**
 
-## Featured projects
+## Featured work
 
-<a href="https://github.com/akash00702/route-log-lens"><img src="./profile-art/route.svg" alt="Route Log Lens — view repository" width="690"></a>
+<a href="https://github.com/akash00702/route-log-lens"><img src="./profile-art/route.svg" alt="Route Log Lens — open project" width="690"></a>
 
-### [Route Log Lens](https://github.com/akash00702/route-log-lens) · JavaScript
-A browser tool that turns local API logs into a ranked list of slow and failing routes. Open the included sample to see the results without uploading any data.
+### Route Log Lens
 
-<a href="https://github.com/akash00702/candy-crash"><img src="./profile-art/game.svg" alt="Candy Crush Mini-game — view repository" width="690"></a>
+**Problem:** It’s hard to tell which API route needs attention when request logs are scattered across many lines.  
+**Approach:** Group logs by HTTP method and route, count server errors, and rank routes by p95 latency. The browser processes the logs locally.  
+**Try it:** Open `index.html` and click **Try sample logs**. [Quick start](https://github.com/akash00702/route-log-lens#try-it-in-two-minutes) · [Analysis code](https://github.com/akash00702/route-log-lens/blob/HEAD/analyze.js)
 
-### [Candy Crush Mini-game](https://github.com/akash00702/candy-crash) · JavaScript
-A match-three browser game with timed and endless modes, a scoreboard, and a timer.
+<a href="https://github.com/akash00702/candy-crash"><img src="./profile-art/game.svg" alt="Candy Crush Mini-game — open project" width="690"></a>
 
-<a href="https://github.com/akash00702/dependency-wave-planner"><img src="./profile-art/planner.svg" alt="Dependency Wave Planner — view repository" width="690"></a>
+### Candy Crush Mini-game
 
-### [Dependency Wave Planner](https://github.com/akash00702/dependency-wave-planner) · Node.js
-A CLI that groups tasks by dependency, detects cycles, and estimates how long a project can take with parallel work.
+**Experience:** Play a match-three game in timed or endless mode, with score tracking and a countdown for timed rounds.  
+**Explore:** [Game screen](https://github.com/akash00702/candy-crash/blob/HEAD/index.html) · [Game logic](https://github.com/akash00702/candy-crash/blob/HEAD/script.js)
 
-**More projects:** [Portfolio website source](https://github.com/akash00702/Portfolio_V_2.O) · [CSV Quality Audit](https://github.com/akash00702/csv-quality-audit)
+<a href="https://github.com/akash00702/dependency-wave-planner"><img src="./profile-art/planner.svg" alt="Dependency Wave Planner — open project" width="690"></a>
+
+### Dependency Wave Planner
+
+**Problem:** Which tasks can run together, and what still needs to finish first?  
+**Approach:** Use a dependency graph to group tasks into waves, flag cycles, and estimate completion time assuming unlimited parallel workers.  
+**Try it:** Run `node cli.js sample.json`. [Sample input](https://github.com/akash00702/dependency-wave-planner/blob/HEAD/sample.json) · [Planner tests](https://github.com/akash00702/dependency-wave-planner/blob/HEAD/planner.test.js)
 
 ## Tech stack
 
@@ -40,3 +46,5 @@ A CLI that groups tasks by dependency, detects cycles, and estimates how long a 
 - **Front end:** HTML, CSS, JavaScript
 - **Programming and data:** Python, SQL
 - **Currently practicing:** Node.js, Express, MongoDB
+
+**Also on GitHub:** [CSV Quality Audit](https://github.com/akash00702/csv-quality-audit) · [Portfolio website source](https://github.com/akash00702/Portfolio_V_2.O)
