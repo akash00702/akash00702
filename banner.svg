@@ -1,34 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="300" viewBox="0 0 960 300" role="img" aria-labelledby="title desc">
-<title id="title">Akash</title>
-<desc id="desc">Front-end and full-stack development</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="320" viewBox="0 0 960 320" role="img" aria-label="Akash — Front-end and full-stack development"><title>Akash — Front-end and full-stack development</title>
 <defs>
-  <linearGradient id="base" x2="1" y2=".8">
-    <stop stop-color="#0b1324"/><stop offset="1" stop-color="#132a43"/>
-  </linearGradient>
-  <radialGradient id="glow">
-    <stop stop-color="#1c766e" stop-opacity=".66"/><stop offset="1" stop-color="#1c766e" stop-opacity="0"/>
-  </radialGradient>
-  <linearGradient id="line"><stop stop-color="#75f0c7"/><stop offset="1" stop-color="#83b8ff"/></linearGradient>
-  <pattern id="dots" width="19" height="19" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#a8c3e7" opacity=".27"/></pattern>
-  <clipPath id="frame"><rect width="960" height="300" rx="24"/></clipPath>
+ <linearGradient id="bg" x2="1" y2=".65"><stop stop-color="#190d39"/><stop offset=".48" stop-color="#20235d"/><stop offset="1" stop-color="#092c49"/></linearGradient>
+ <linearGradient id="neon" x2="1" y2=".25"><stop stop-color="#ff8bdd"/><stop offset=".5" stop-color="#c2a0ff"/><stop offset="1" stop-color="#64f6e1"/></linearGradient>
+ <radialGradient id="light"><stop stop-color="#9346e8" stop-opacity=".55"/><stop offset="1" stop-color="#9346e8" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M25 0H0V25" fill="none" stroke="#cfd6ff" stroke-width="1" opacity=".13"/></pattern>
+ <clipPath id="crop"><rect width="960" height="320" rx="25"/></clipPath>
 </defs>
-<g clip-path="url(#frame)">
-  <rect width="960" height="300" fill="url(#base)"/>
-  <ellipse cx="762" cy="145" rx="340" ry="282" fill="url(#glow)"/>
-  <rect x="570" y="8" width="390" height="290" fill="url(#dots)"/>
-  <path d="M595 255h64l25-25h148l28-28h41m-258-144h75l24-24h105l34 34h65" fill="none" stroke="#77b6ce" stroke-width="1.5" opacity=".45" stroke-linecap="round"/>
-  <circle cx="595" cy="255" r="4" fill="#83b8ff"/><circle cx="643" cy="58" r="4" fill="#75f0c7"/><circle cx="901" cy="202" r="4" fill="#75f0c7"/>
-  <rect x="635" y="82" width="230" height="137" rx="15" fill="#0a1728" stroke="#6dafb8" stroke-opacity=".65"/>
-  <path d="M636 114h228" stroke="#456b80" stroke-width="1"/>
-  <circle cx="653" cy="98" r="3.2" fill="#75f0c7"/><circle cx="665" cy="98" r="3.2" fill="#83b8ff"/><circle cx="677" cy="98" r="3.2" fill="#a8c3e7"/>
-  <path d="m714 153-17 14 17 14m72-28 17 14-17 14m-27-38-17 48" fill="none" stroke="url(#line)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="56" y="50" width="226" height="32" rx="16" fill="#183146"/>
-  <circle cx="73" cy="66" r="4" fill="#75f0c7"/>
-  <g font-family="system-ui, Segoe UI, sans-serif">
-    <text x="86" y="71" fill="#a2f4d9" font-size="13" font-weight="700" letter-spacing="1.6">DEVELOPER PORTFOLIO</text>
-    <text x="52" y="158" fill="#f6fbff" font-size="89" font-weight="780" letter-spacing="-3">Akash<tspan fill="#75f0c7">.</tspan></text>
-    <text x="57" y="202" fill="#d4e5f8" font-size="27" font-weight="500">Front-end &amp; full-stack development</text>
-    <path d="M58 241h300" stroke="url(#line)" stroke-width="2" opacity=".8"/>
-  </g>
-</g>
-</svg>
+<g clip-path="url(#crop)">
+ <rect width="960" height="320" fill="url(#bg)"/>
+ <ellipse cx="400" cy="30" rx="490" ry="270" fill="url(#light)"/>
+ <rect x="530" width="430" height="320" fill="url(#grid)"/>
+ <path d="M460 294c130-66 163-37 277-17 73 13 154-28 235-65" fill="none" stroke="url(#neon)" stroke-width="4" opacity=".9"/>
+ <path d="M458 310c137-53 179-25 277-13 81 10 151-25 235-65" fill="none" stroke="#86e8fa" stroke-opacity=".27" stroke-width="1.5"/>
+ <g transform="translate(740 149)">
+  <ellipse rx="149" ry="53" transform="rotate(-22)" fill="none" stroke="#ff9bd4" stroke-width="2" opacity=".64"/>
+  <ellipse rx="149" ry="53" transform="rotate(28)" fill="none" stroke="#72f3e7" stroke-width="2" opacity=".68"/>
+  <circle r="82" fill="#161945" stroke="url(#neon)" stroke-width="2"/>
+  <rect x="-53" y="-36" width="106" height="72" rx="13" fill="#222555" stroke="#8c8fcd" stroke-width="1.5"/>
+  <path d="m-26-4-13 12 13 12m53-24 13 12-13 12m-19-31-13 39" fill="none" stroke="url(#neon)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="109" cy="54" r="7" fill="#ffd381"/><circle cx="-116" cy="-57" r="6" fill="#fca2df"/>
+  <path d="M108-78v22m-11-11h22M-108 67v16m-8-8h16" stroke="#a2fff0" stroke-width="2" stroke-linecap="round"/>
+ </g>
+ <g font-family="system-ui, Segoe UI, sans-serif">
+  <rect x="56" y="49" width="224" height="31" rx="15.5" fill="#3b2564" stroke="#b798ff" stroke-opacity=".65"/>
+  <circle cx="72" cy="64.5" r="3.7" fill="#77ffe4"/>
+  <text x="83" y="69.5" fill="#f3e7ff" font-size="13" font-weight="700" letter-spacing="1.7">DEVELOPER PORTFOLIO</text>
+  <text x="47" y="166" fill="#fff9ff" font-size="92" font-weight="780" letter-spacing="-3.5">Akash<tspan fill="#ff9fdd">.</tspan></text>
+  <text x="55" y="209" fill="#edf0ff" font-size="26" font-weight="500">Front-end &amp; full-stack development</text>
+  <rect x="56" y="241" width="180" height="5" rx="2.5" fill="url(#neon)"/>
+ </g>
+</g></svg>
