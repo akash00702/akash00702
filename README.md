@@ -16,7 +16,7 @@ I’m a Computer Science and Engineering student focused on front-end and full-s
 | [Portfolio website](https://github.com/akash00702/Portfolio_V_2.O) | Source for a personal portfolio built with HTML, CSS, and JavaScript. |
 | [Candy Crush mini-game](https://github.com/akash00702/candy-crash) | A browser match-three game with timed and endless modes. |
 
-## AI-assisted portfolio demos
+## Other Projects
 
 | Project | What it does |
 | --- | --- |
